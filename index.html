@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jenique Gray | Creative Portfolio</title>
+
+<!-- EMBEDDED CSS -->
+<style>
+  /* BASIC RESET */
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Helvetica Neue', sans-serif; }
+  body { background: #f8f8f8; color: #111; }
+
+  /* NAVIGATION */
+  nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; position: sticky; top: 0; background: white; z-index: 10; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+  nav ul { display: flex; list-style: none; }
+  nav li { margin-left: 20px; }
+  nav a { text-decoration: none; color: #111; font-weight: 500; }
+
+  /* HERO */
+  .hero { height: 70vh; display: flex; flex-direction: column; justify-content: center; align-items: center; background: #111; color: white; text-align: center; }
+  .hero h2 { font-size: 2.5rem; }
+  .hero p { margin-top: 10px; font-size: 1.2rem; }
+
+  /* SECTIONS */
+  .section { padding: 80px 40px; }
+  .section.dark { background: #111; color: white; }
+  .section h2 { text-align: center; font-size: 2rem; margin-bottom: 40px; }
+
+  /* GRID CARDS */
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+  .card { position: relative; overflow: hidden; border-radius: 12px; cursor: pointer; }
+  .card img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+  .card:hover img { transform: scale(1.08); }
+  .overlay { position: absolute; inset: 0; background: rgba(0,0,0,0.55); color: white; display: flex; flex-direction: column; justify-content: center; align-items: center; opacity: 0; transition: opacity 0.3s ease; text-align: center; padding: 20px; }
+  .card:hover .overlay { opacity: 1; }
+
+  /* CONTACT */
+  .contact { text-align: center; }
+
+  /* FOOTER */
+  footer { text-align: center; padding: 20px; background: #111; color: white; }
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+  <h1>Jenique Gray</h1>
+  <ul>
+    <li><a href="#rebrands">Rebrands</a></li>
+    <li><a href="#ads">Ads</a></li>
+    <li><a href="#social">Social</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <h2>Branding • Ads • Social Media</h2>
+  <p>Visual storytelling through strategy-led design.</p>
+</header>
+
+<!-- REBRANDS -->
+<section id="rebrands" class="section">
+  <h2>Rebrands</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="assets/rebrand1.jpg" alt="Rebrand project">
+      <div class="overlay">
+        <h3>Brand Reposition</h3>
+        <p>Visual identity, messaging, launch assets</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="assets/rebrand2.jpg" alt="Rebrand project">
+      <div class="overlay">
+        <h3>Logo Refresh</h3>
+        <p>Modernized look and feel</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ADS -->
+<section id="ads" class="section dark">
+  <h2>Ads</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="assets/ad1.jpg" alt="Ad design">
+      <div class="overlay">
+        <h3>Paid Campaign</h3>
+        <p>Instagram & Facebook ads</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="assets/ad2.jpg" alt="Ad design">
+      <div class="overlay">
+        <h3>Google Ads</h3>
+        <p>Targeted PPC campaign</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL MEDIA -->
+<section id="social" class="section">
+  <h2>Social Media</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="assets/social1.jpg" alt="Social media post">
+      <div class="overlay">
+        <h3>Content Series</h3>
+        <p>Instagram feed + story templates</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="assets/social2.jpg" alt="Social media post">
+      <div class="overlay">
+        <h3>Campaign Post</h3>
+        <p>Engagement-driven content</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact">
+  <h2>Let’s Work Together</h2>
+  <p>Email: <a href="mailto:jenique.a.gray@gmail.com">jenique.a.gray@gmail.com</a></p>
+  <p>Instagram / Behance / LinkedIn</p>
+</section>
+
+<!-- FOOTER -->
+<footer>© 2026 Jenique Gray</footer>
+
+<!-- EMBEDDED JS -->
+<script>
+  // Smooth scrolling
+  document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      document.querySelector(link.getAttribute('href'))
+        .scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+</script>
+
+</body>
+</html>
